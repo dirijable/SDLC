@@ -76,23 +76,32 @@
                 <mxCell id="s24" parent="1" vertex="1" value="" style="shape=module;jettyWidth=6;jettyHeight=3;html=1;whiteSpace=wrap;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=10;fontColor=#000000;">
                     <mxGeometry x="907.0" y="706.0" width="16.0" height="16.0" as="geometry" />
                 </mxCell>
-                <mxCell id="s25" parent="1" edge="1" value="HTTPS" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=none;">
+                <mxCell id="s25" parent="1" edge="1" value="" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;endArrow=none;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="295.0" y="248.0" as="sourcePoint" />
                         <mxPoint x="434.0" y="248.0" as="targetPoint" />
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="s26" parent="1" edge="1" value="JDBC" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=none;">
+                <mxCell id="s26" parent="1" edge="1" value="" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;endArrow=none;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="1180.0" y="248.0" as="sourcePoint" />
                         <mxPoint x="1331.0" y="248.0" as="targetPoint" />
                     </mxGeometry>
                 </mxCell>
-                <mxCell id="s27" parent="1" edge="1" value="«manifest»" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=8;dashed=1;dashPattern=6 4;">
+                <mxCell id="s27" parent="1" edge="1" value="" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;endArrow=open;endSize=8;dashed=1;dashPattern=6 4;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="807.0" y="521.0" as="sourcePoint" />
                         <mxPoint x="807.0" y="700.0" as="targetPoint" />
                     </mxGeometry>
+                </mxCell>
+                <mxCell id="s25Label" parent="1" vertex="1" value="HTTPS" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
+                    <mxGeometry as="geometry" x="328.5" y="224" width="72" height="14" />
+                </mxCell>
+                <mxCell id="s26Label" parent="1" vertex="1" value="JDBC" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
+                    <mxGeometry as="geometry" x="1219.5" y="224" width="72" height="14" />
+                </mxCell>
+                <mxCell id="s27Label" parent="1" vertex="1" value="«manifest»" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
+                    <mxGeometry as="geometry" x="811" y="590" width="72" height="14" />
                 </mxCell>
             </root>
         </mxGraphModel>

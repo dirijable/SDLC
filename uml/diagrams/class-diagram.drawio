@@ -52,14 +52,11 @@
                 <mxCell id="s16" parent="1" vertex="1" value="&lt;p style=&quot;margin:0;margin-top:4px;text-align:center;&quot;&gt;&lt;b&gt;schedule::ReminderService&lt;/b&gt;&lt;/p&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;hr size=&quot;1&quot; style=&quot;border-style:solid;&quot;/&gt;&lt;p style=&quot;margin:0;margin-left:4px;&quot;&gt;+ dueOn(month: YearMonth): LocalDate&lt;/p&gt;&lt;p style=&quot;margin:0;margin-left:4px;&quot;&gt;+ incompleteMasters(month: YearMonth): Master [*]&lt;/p&gt;" style="verticalAlign=top;align=left;overflow=fill;html=1;whiteSpace=wrap;rounded=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;fontFamily=Arial;fontSize=10;fontColor=#000000;">
                     <mxGeometry x="1216.0" y="785.0" width="315.0" height="66.0" as="geometry" />
                 </mxCell>
-                <mxCell id="s17" parent="1" edge="1" value="клиент 1" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=8;">
+                <mxCell id="s17" parent="1" edge="1" value="" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;endArrow=open;endSize=8;">
                     <mxGeometry relative="1" as="geometry">
                         <mxPoint x="468.0" y="143.0" as="sourcePoint" />
                         <mxPoint x="409.0" y="143.0" as="targetPoint" />
                     </mxGeometry>
-                </mxCell>
-                <mxCell id="s18" parent="1" vertex="1" value="*" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
-                    <mxGeometry x="449.0" y="125.0" width="18.0" height="14.0" as="geometry" />
                 </mxCell>
                 <mxCell id="s19" parent="1" edge="1" value="" style="html=1;rounded=0;edgeStyle=none;strokeColor=#000000;strokeWidth=1.1;fontFamily=Arial;fontSize=10;fontColor=#000000;labelBackgroundColor=#FFFFFF;endArrow=open;endSize=8;dashed=1;dashPattern=6 4;">
                     <mxGeometry relative="1" as="geometry">
@@ -198,6 +195,15 @@
                 </mxCell>
                 <mxCell id="s44" parent="1" vertex="1" value="SlotKey = (masterId, date, hour). BookingForm — данные формы записи." style="text;html=1;whiteSpace=wrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontStyle=2;fontSize=11;fontColor=#000000;align=center;">
                     <mxGeometry x="680.0" y="1035.0" width="760.0" height="61.0" as="geometry" />
+                </mxCell>
+                <mxCell id="s17Label" parent="1" vertex="1" value="клиент" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
+                    <mxGeometry as="geometry" x="402.5" y="122" width="72" height="14" />
+                </mxCell>
+                <mxCell id="s18Label" parent="1" vertex="1" value="*" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
+                    <mxGeometry as="geometry" x="422" y="150" width="72" height="14" />
+                </mxCell>
+                <mxCell id="s17Multiplicity" parent="1" vertex="1" value="1" style="text;html=1;whiteSpace=nowrap;verticalAlign=middle;spacing=0;fontFamily=Arial;fontSize=10;fontColor=#000000;align=center;">
+                    <mxGeometry as="geometry" x="382" y="150" width="72" height="14" />
                 </mxCell>
             </root>
         </mxGraphModel>
