@@ -227,7 +227,7 @@ UC-08 и UC-11 переводят доступную актёру предсто
 
 **Viewpoint.** Logical и Information. Представление нужно разработчику и тестировщику для распределения операций и проверки ограничений модели данных.
 
-**Representation.** [Диаграмма](../uml/images/class-diagram.png) · [draw.io](../uml/models/class-diagram.drawio) · [PlantUML](../uml/models/class-diagram.puml).
+**Representation.** [Диаграмма](../uml/diagrams/class-diagram.png) · [draw.io](../uml/diagrams/class-diagram.drawio) · [PlantUML](../uml/diagrams/class-diagram.puml).
 
 Модель данных из §3.3 уточнена типами, видимостью и кратностями. Booking связан с одним клиентом, мастером и услугой. Календарь мастера состоит из объектов WorkDay. MasterService связывает мастера и услугу. SlotBlock представляет закрытие часа. Операции создания и отмены согласованы с UC-05 и UC-08.
 
@@ -237,7 +237,7 @@ UC-08 и UC-11 переводят доступную актёру предсто
 
 **Viewpoint.** Composition, Dependency и Interface. Представление нужно разработчику для проверки границ модулей и контрактов между ними.
 
-**Representation.** [Диаграмма](../uml/images/component-diagram.png) · [draw.io](../uml/models/component-diagram.drawio) · [PlantUML](../uml/models/component-diagram.puml).
+**Representation.** [Диаграмма](../uml/diagrams/component-diagram.png) · [draw.io](../uml/diagrams/component-diagram.drawio) · [PlantUML](../uml/diagrams/component-diagram.puml).
 
 Подсистема BarberBook включает Web, Auth, Catalog, Booking, Schedule, Reminder и Persistence. Web направляет запросы через интерфейсы модулей. Booking проверяет час через ScheduleApi и обращается к BookingRepository. Persistence реализует контракты репозиториев и обращается к PostgreSQL через JDBC. Порт HTTPS делегирован компоненту Web.
 
@@ -247,7 +247,7 @@ UC-08 и UC-11 переводят доступную актёру предсто
 
 **Viewpoint.** Physical и Deployment. Представление показывает целевую топологию для разработчика и ответственного за развёртывание.
 
-**Representation.** [Диаграмма](../uml/images/deployment-diagram.png) · [draw.io](../uml/models/deployment-diagram.drawio) · [PlantUML](../uml/models/deployment-diagram.puml).
+**Representation.** [Диаграмма](../uml/diagrams/deployment-diagram.png) · [draw.io](../uml/diagrams/deployment-diagram.drawio) · [PlantUML](../uml/diagrams/deployment-diagram.puml).
 
 В целевой конфигурации браузер работает на устройстве пользователя. Среда Java 21 / Spring Boot на сервере приложения выполняет barberbook.jar. JAR содержит классы, шаблоны и библиотеки. PostgreSQL представлен отдельной средой. Браузер использует HTTPS для связи с приложением, приложение обращается к СУБД по JDBC.
 
